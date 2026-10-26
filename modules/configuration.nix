@@ -12,6 +12,10 @@
   hardware.bluetooth.enable = true;
 
   networking = {
+    firewall = {
+      enable = true;
+      allowedTCPPorts = [ 8188 ];
+    };
     hostName = "nixos";
     networkmanager.enable = true;
   };
@@ -35,7 +39,7 @@
       ];
     };
   };
-  
+
   services.gvfs.enable = true; # Network access in nautilus
 
   time.timeZone = "Asia/Manila";

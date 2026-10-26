@@ -22,7 +22,7 @@
     nil # Zed Nix LSP
     nixd # Zed Nix LSP
     nixfmt # Zed Nix LSP
-    nodejs
+    nodejs_latest
     odin
     poppler-utils # pdfpp
     protonup-rs
