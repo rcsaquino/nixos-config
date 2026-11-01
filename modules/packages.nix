@@ -1,19 +1,20 @@
 { pkgs, ... }:
 {
   nixpkgs.config.allowUnfree = true;
+  
   environment.systemPackages = with pkgs; [
     adwaita-icon-theme # Icons for nautilus
     alacritty
     aria2
     bun
     catppuccin-cursors.mochaDark
+    faugus-launcher
     fd # Pi Agent
     gcc
     gh
     gnumake
     go
     google-chrome
-    hydralauncher
     hyperfine
     mangohud
     mpv
@@ -25,8 +26,6 @@
     nodejs_latest
     odin
     poppler-utils # pdfpp
-    protonup-rs
-    python3 # Hydra Launcher
     qimgv # Image viewer
     ripgrep # Pi Agent
     rustup

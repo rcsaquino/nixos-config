@@ -39,7 +39,16 @@ in
     ];
   };
 
-  # Remove Window Decorations
+  # Workaround for Chrome's 10-bit video black-screen bug on NVIDIA + native Wayland
+  nixpkgs.overlays = [
+    (final: prev: {
+      google-chrome = prev.google-chrome.override {
+        commandLineArgs = "--disable-gpu-memory-buffer-video-frames";
+      };
+    })
+  ];
+
+  # Remove GTK titlebar buttons (system default; ~/.config/dconf/user can override)
   programs.dconf = {
     enable = true;
     profiles.user.databases = [
