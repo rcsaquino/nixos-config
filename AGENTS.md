@@ -24,7 +24,7 @@ When you change the repo, update this file in the same session (new commands, go
 - aria2 uses `dotfiles/aria2/.config/aria2/aria2.conf`; link it with `scripts/dotf/dotf.sh link aria2`. Fish's `aria` function adds a filename banner and highlighted in-place checkbox picker for torrents; magnets fetch metadata before prompting, and confirmed selections persist by info-hash under `~/Downloads/aria2/state/`.
 - Some `scripts/` are embedded into the system via `builtins.readFile` (e.g. `suspend-mode.sh` in `modules/extras.nix`). Do not move/rename those without updating the reference.
 - `modules/extras.nix` also uses relative paths (`../assets/viber-font.conf` in the Viber desktop override). Moving `extras.nix` breaks them. Its suspend-mode sudo rule hardcodes `/run/current-system/sw/bin/suspend-mode`.
-- `scripts/toggle-speakers/` is standalone Python with a local `.venv` and a gitignored `.env` holding Tuya API secrets. Never commit `.env`.
+- `scripts/toggle-speakers/` is standalone Python with a local `.venv` and a gitignored `.env` holding Tuya API secrets. Never commit `.env`. Deps (`requests`, `python-dotenv`) are in `requirements.txt`; the venv is uv-created with no `pip`, so install with `uv pip install --python .venv/bin/python -r requirements.txt`. `main.py` needs an argument (`on`/`off`) or it dies with `IndexError`.
 
 ## Gotchas
 
