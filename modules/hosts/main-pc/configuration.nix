@@ -1,4 +1,3 @@
-{ ... }:
 {
   # Lofree Flow Fix
   boot.extraModprobeConfig = ''
