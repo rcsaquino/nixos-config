@@ -23,7 +23,7 @@ sidebar = "full"
 sidebar_section = "none"
 
 [hooks]
-started = "~/nixos-config/scripts/toggle-speakers/.venv/bin/python ~/nixos-config/scripts/toggle-speakers/main.py on"
+session_unlocked = "~/nixos-config/scripts/toggle-speakers/.venv/bin/python ~/nixos-config/scripts/toggle-speakers/main.py on"
 shutting_down = "~/nixos-config/scripts/toggle-speakers/.venv/bin/python ~/nixos-config/scripts/toggle-speakers/main.py off"
 
 [location]

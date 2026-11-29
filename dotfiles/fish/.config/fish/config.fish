@@ -9,9 +9,10 @@ alias zz="cd .."
 
 # APPS
 alias mods="rm -rf ~/sandbox/mhw-mod-manager/target && nix run ~/sandbox/mhw-mod-manager"
-alias habi="nix run github:rcsaquino/habi"
+alias habi="~/apps/habi/target/release/habi"
 alias pi="export (grep -E '^[^#;].+=.*' ~/.pi/agent/.env | xargs -L 1) && command pi"
 alias pomo="nix run github:Bahaaio/pomo"
+alias hearth="~/gitfiles/hearth-agent/target/release/hearth"
 
 # DOTFILES
 alias dotf="~/nixos-config/scripts/dotf/dotf.sh"

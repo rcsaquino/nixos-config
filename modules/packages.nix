@@ -7,7 +7,10 @@
     alacritty
     aria2
     bun
+    cargo # Rust
     catppuccin-cursors.mochaDark
+    clippy # Rust
+    discord
     faugus-launcher
     fd # Pi Agent
     gcc
@@ -28,14 +31,17 @@
     poppler-utils # pdfpp
     qimgv # Image viewer
     ripgrep # Pi Agent
-    rustup
+    rustc # Rust
+    rustfmt # Rust
     stremio-linux-shell
     telegram-desktop
+    upscayl
     uv
     vim
     vlang
     wl-clipboard # Pi Agent
     xwayland-satellite # Steam
     zed-editor
+    zoom-us
   ];
 }

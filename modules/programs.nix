@@ -1,5 +1,9 @@
 {
   programs = {
+    appimage = {
+      enable = true;
+      binfmt = true;
+    };
     fish.enable = true;
     git = {
       enable = true;
