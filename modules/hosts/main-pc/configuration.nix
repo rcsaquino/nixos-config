@@ -6,7 +6,7 @@
 
   # NVIDIA Stuff
   environment.sessionVariables = {
-    __GL_SHADER_DISK_CACHE_SIZE = "107374182400";
+    __GL_SHADER_DISK_CACHE_SIZE = "17179869184";
   };
   hardware.nvidia = {
     open = true; # Use latest drivers

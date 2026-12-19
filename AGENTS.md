@@ -32,6 +32,7 @@ When you change the repo, update this file in the same session (new commands, go
 - GTK titlebar buttons: `modules/extras.nix` sets dconf `button-layout ":"`, but `~/.config/dconf/user` overrides the system dconf DB. Re-apply with `dconf write /org/gnome/desktop/wm/preferences/button-layout "':"'` (`gsettings` is not installed; `dconf` is). Niri's `prefer-no-csd` cannot remove libadwaita headerbars.
 - `modules/extras.nix` pins a `fetchurl` hash for the Notion icon; changing that URL requires updating its hash (use `nix-prefetch-url`). Viber uses nixpkgs `viber` with an `overrideAttrs` (no FHS wrapper, no pinned hash).
 - `allowUnfree` is enabled in `modules/packages.nix`; flake `nixConfig` adds the noctalia.cachix.org substituter.
+- Hex (voice dictation, in `~/.nix-profile/bin`) cannot bind its own global shortcut on niri (GlobalShortcuts portal fails). Its dictation hotkey is the niri bind `Super+A` → `hex dictation toggle` in `niri/binds.kdl` (press-and-hold `press {}`/`release {}` binds are docs "next release" only — not in niri 26.04; switch when niri ships it); Hex autostarts at login via its own `~/.config/autostart/anomaly.hex.desktop` (Launch at login), no niri `spawn-at-startup` needed. If `hex` commands answer `outdated`, an older Hex process survived an update — kill it and run `hex start`.
 - Hardware context: AMD Ryzen 5 7500F + RTX 5060 Ti (explains `hardware.nvidia.open`), Thermalright cooler (explains the trcc-linux module).
 
 ## Main PC Specs

@@ -40,7 +40,17 @@
     };
   };
 
-  services.gvfs.enable = true; # Network access in nautilus
+  services = {
+    gvfs.enable = true; # Network access in nautilus
+    syncthing = {
+      enable = true;
+      user = "rcsaquino";
+      group = "users";
+      dataDir = "/home/rcsaquino";
+      configDir = "/home/rcsaquino/.config/syncthing";
+      openDefaultPorts = true;
+    };
+  };
 
   time.timeZone = "Asia/Manila";
 

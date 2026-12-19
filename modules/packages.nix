@@ -27,6 +27,7 @@
     nixd # Zed Nix LSP
     nixfmt # Zed Nix LSP
     nodejs_latest
+    obsidian
     odin
     poppler-utils # pdfpp
     qimgv # Image viewer
